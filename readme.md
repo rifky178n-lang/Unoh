@@ -1,7 +1,7 @@
 # :black_joker: uno multiplayer web app
-### this is an uno multiplayer web application that can support theoretically infinite number of players at the same game so that you can enjoy the beauty of uno with your friends without leaving any one behind
+### this is an uno multiplayer web application that can support theoretically infinite number of players at the same game so that you can enjoy the beauty of uno with your friends without leaving anyone behind
 
-#### the game link: https://uno-multiplayer-nodejs.herokuapp.com/
+#### the game link: https://uno-multiplayer.onrender.com/
  #### the game supports:
  <ul>
  <li>hosting and joining games</li>
@@ -9,8 +9,9 @@
  <li>in game chat</li>
  <li>all the cards are supported with their special effects on the game</li>
  <li>score system</li>
- <li>rematch with the same players after the game ends</li>
+ <li>the winner can have rematch with the same players after the game ends</li>
  <li>standard uno rules so no stacking or other non-standard rules are allowed</li>
+ <li>the host can kick players</li>
  </ul>
 
 ### :eyeglasses: for tech nerds like me 
@@ -32,22 +33,15 @@
 
 #### almost all the game is written in typescript/javascript for both the backend and front end 
 
+#### old game
 ![uno gif](screenshots/uno.gif)
+
+#### newish game (after the latest update)
+![uno gif](screenshots/uno_linked.gif)
+
 ### walkthrough the game
-<h4>choose how you want to play cards whether by single or double mouse click</h4>
-<img src="screenshots/1.png">
-<h4>enter the nickname you want to use</h4>
-<img src="screenshots/2.png">
-<h4>choose if you want ot host new game or join already hosted game</h4>
-<img src="screenshots/3-a.png">
-<h4>if you choost to host you will be given game id</h4>
-<img src="screenshots/4.png">
-<h4>if you choost to join you will need to enter the game id</h4>
-<img src="screenshots/3-b.png">
-<h4>the players queue</h4>
-<img src="screenshots/5.png">
-<h4>the game ui</h4>
-<img src="screenshots/6.png">
+<h4>Well the latest update just made the game a piece of cake to figure out on your own, no need for these screenshots anymore :) </h4>
+
 
 
 #### what will i add in the future:
